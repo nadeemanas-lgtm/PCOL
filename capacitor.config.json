@@ -1,0 +1,7 @@
+{
+  "appId": "com.pcol.snooker",
+  "appName": "PCOL Snooker",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
